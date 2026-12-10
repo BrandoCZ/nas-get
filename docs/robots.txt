@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brandocz.github.io/nas-get/sitemap.xml
