@@ -62,8 +62,9 @@ def head(lang, key, page, jsonld):
         f'<meta name="description" content="{desc}">'
         f'<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">'
         f'<meta property="og:type" content="website"><meta property="og:url" content="{url(lang, key)}">'
-        f'<meta property="og:site_name" content="{NAME}"><meta property="og:image" content="{BASE}icon-512.png">'
-        f'<meta name="twitter:card" content="summary">{data}{preload}</head>\n'
+        f'<meta property="og:site_name" content="{NAME}"><meta property="og:image" content="{BASE}share-{lang}.jpg">'
+        '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="514">'
+        f'<meta name="twitter:card" content="summary_large_image">{data}{preload}</head>\n'
     )
 
 
